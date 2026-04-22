@@ -579,6 +579,192 @@
       .hero-stats { gap: 0; }
       .stat { padding: 12px 16px 12px 0; margin-right: 16px; }
     }
+    /* ══════════════════ SPECIALISTS ══════════════════ */
+    #equipe-specialistes {
+      padding: 100px 5%;
+      background: var(--blue-deep);
+      position: relative; overflow: hidden;
+    }
+    #equipe-specialistes::before {
+      content: '';
+      position: absolute; right: -200px; bottom: -200px;
+      width: 500px; height: 500px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(26,95,180,0.2), transparent 70%);
+    }
+    #equipe-specialistes .section-tag { background: rgba(255,255,255,0.12); color: rgba(255,255,255,0.9); }
+    #equipe-specialistes .section-title { color: white; }
+    #equipe-specialistes .section-title span { color: #93c5fd; }
+    #equipe-specialistes .section-sub { color: rgba(255,255,255,0.6); }
+
+    .director-card {
+      display: flex; align-items: center; gap: 24px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 20px; padding: 28px 32px;
+      margin-bottom: 40px; position: relative; z-index: 1;
+    }
+    .director-avatar {
+      width: 72px; height: 72px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue), #3b82f6);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.8rem; flex-shrink: 0;
+      box-shadow: 0 8px 24px rgba(26,95,180,0.4);
+    }
+    .director-info h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem; font-weight: 700; color: white; margin-bottom: 4px;
+    }
+    .director-info .d-role {
+      color: #93c5fd; font-size: 0.82rem; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.08em;
+    }
+    .director-info .d-title {
+      color: rgba(255,255,255,0.65); font-size: 0.85rem; margin-top: 6px;
+    }
+    .director-badge {
+      margin-left: auto;
+      background: var(--blue); color: white;
+      padding: 8px 18px; border-radius: 50px;
+      font-size: 0.75rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.08em;
+      white-space: nowrap;
+    }
+
+    .specialists-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 14px; position: relative; z-index: 1;
+    }
+    .spec-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 14px; padding: 18px 20px;
+      display: flex; align-items: center; gap: 14px;
+      transition: background 0.25s, border-color 0.25s, transform 0.25s;
+      cursor: default;
+    }
+    .spec-card:hover {
+      background: rgba(255,255,255,0.11);
+      border-color: rgba(147,197,253,0.3);
+      transform: translateY(-3px);
+    }
+    .spec-icon {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--blue-dark), var(--blue));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; flex-shrink: 0;
+    }
+    .spec-card span {
+      color: rgba(255,255,255,0.88); font-size: 0.88rem; font-weight: 500; line-height: 1.3;
+    }
+
+    /* ══════════════════ TARIFS ══════════════════ */
+    #tarifs {
+      padding: 100px 5%;
+      background: var(--off-white);
+    }
+    .tarifs-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 18px; margin-top: 56px;
+    }
+    .tarif-card {
+      background: white; border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 20px rgba(26,95,180,0.07);
+      border: 1.5px solid transparent;
+      transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s;
+      position: relative; overflow: hidden;
+    }
+    .tarif-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 4px;
+      background: linear-gradient(90deg, var(--blue-dark), var(--blue));
+    }
+    .tarif-card:hover {
+      border-color: var(--blue-light);
+      transform: translateY(-5px);
+      box-shadow: 0 16px 40px rgba(26,95,180,0.15);
+    }
+    .tarif-specialite {
+      font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--blue);
+      margin-bottom: 12px;
+    }
+    .tarif-nom {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem; font-weight: 700; color: var(--text);
+      margin-bottom: 16px; line-height: 1.2;
+    }
+    .tarif-prix {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.9rem; font-weight: 700; color: var(--blue-dark);
+      line-height: 1;
+    }
+    .tarif-prix span {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.8rem; font-weight: 600; color: var(--muted);
+      margin-left: 4px;
+    }
+    .tarif-note {
+      font-size: 0.75rem; color: var(--muted); margin-top: 8px;
+    }
+    .tarif-tbd {
+      font-size: 1.1rem; font-weight: 600; color: var(--muted);
+      font-style: italic;
+    }
+
+    /* ══════════════════ ASSURANCES ══════════════════ */
+    #assurances {
+      padding: 80px 5%;
+      background: white;
+    }
+    .assurances-wrap {
+      display: flex; align-items: center; gap: 64px; margin-top: 48px;
+    }
+    .assurances-left { flex: 1; }
+    .assurances-left p {
+      color: var(--muted); font-size: 0.97rem; line-height: 1.75;
+      margin-bottom: 28px;
+    }
+    .assurances-grid {
+      flex: 1;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+    }
+    .assurance-card {
+      background: var(--off-white);
+      border: 1.5px solid var(--blue-light);
+      border-radius: 16px; padding: 22px 20px;
+      display: flex; align-items: center; gap: 14px;
+      transition: background 0.25s, border-color 0.25s, transform 0.25s, box-shadow 0.25s;
+      cursor: default;
+    }
+    .assurance-card:hover {
+      background: var(--blue-light);
+      border-color: var(--blue);
+      transform: translateY(-4px);
+      box-shadow: 0 10px 28px rgba(26,95,180,0.14);
+    }
+    .assurance-logo {
+      width: 44px; height: 44px; border-radius: 10px;
+      background: var(--blue); display: flex; align-items: center;
+      justify-content: center; font-size: 1.1rem; flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(26,95,180,0.25);
+    }
+    .assurance-card h4 { font-weight: 700; font-size: 0.95rem; color: var(--text); }
+    .assurance-card p { font-size: 0.75rem; color: var(--muted); margin-top: 2px; }
+
+    @media (max-width: 960px) {
+      .specialists-grid { grid-template-columns: repeat(2, 1fr); }
+      .tarifs-grid { grid-template-columns: repeat(2, 1fr); }
+      .assurances-wrap { flex-direction: column; gap: 36px; }
+      .assurances-grid { grid-template-columns: repeat(2, 1fr); }
+      .director-card { flex-wrap: wrap; }
+      .director-badge { margin-left: 0; margin-top: 12px; }
+    }
+    @media (max-width: 600px) {
+      .specialists-grid { grid-template-columns: 1fr 1fr; }
+      .tarifs-grid { grid-template-columns: 1fr 1fr; }
+      .assurances-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -591,7 +777,9 @@
   <ul class="nav-links">
     <li><a class="nav-link" href="#about">À propos</a></li>
     <li><a class="nav-link" href="#services">Services</a></li>
-    <li><a class="nav-link" href="#equipe">Notre équipe</a></li>
+    <li><a class="nav-link" href="#equipe">Équipe</a></li>
+    <li><a class="nav-link" href="#tarifs">Tarifs</a></li>
+    <li><a class="nav-link" href="#assurances">Assurances</a></li>
     <li><a class="nav-link" href="#contact">Contact</a></li>
     <li><a class="nav-link nav-cta" href="tel:+22521256276">🚨 Urgences 24h/7j</a></li>
   </ul>
@@ -604,7 +792,9 @@
 <div class="mobile-menu" id="mobileMenu">
   <a href="#about" onclick="closeMobile()">À propos</a>
   <a href="#services" onclick="closeMobile()">Services</a>
-  <a href="#equipe" onclick="closeMobile()">Notre équipe</a>
+  <a href="#equipe" onclick="closeMobile()">Équipe</a>
+  <a href="#tarifs" onclick="closeMobile()">Tarifs</a>
+  <a href="#assurances" onclick="closeMobile()">Assurances</a>
   <a href="#contact" onclick="closeMobile()">Contact</a>
   <a href="tel:+22521256276" class="m-cta">🚨 Urgences 24h/7j</a>
 </div>
@@ -770,6 +960,175 @@
   </div>
 </section>
 
+<!-- ── ÉQUIPE MÉDICALE ── -->
+<section id="equipe-specialistes">
+  <div class="section-header reveal">
+    <div class="section-tag">Notre Équipe</div>
+    <h2 class="section-title">Des spécialistes <span>à votre service</span></h2>
+    <p class="section-sub">Une équipe pluridisciplinaire de médecins qualifiés pour vous accompagner dans tous vos besoins de santé.</p>
+  </div>
+
+  <div class="director-card reveal">
+    <div class="director-avatar">👨‍⚕️</div>
+    <div class="director-info">
+      <h3>Dr. Ahoussi Hilaire ADOM</h3>
+      <div class="d-role">Gérant & Médecin Directeur</div>
+      <div class="d-title">Specialist in Internal Medicine — Fondateur de la CMR</div>
+    </div>
+    <div class="director-badge">Direction Médicale</div>
+  </div>
+
+  <div class="specialists-grid">
+    <div class="spec-card reveal"><div class="spec-icon">🏥</div><span>Chirurgien Général</span></div>
+    <div class="spec-card reveal"><div class="spec-icon">🤰</div><span>Gynécologue Obstétricien</span></div>
+    <div class="spec-card reveal"><div class="spec-icon">🩺</div><span>Médecin Généraliste</span></div>
+    <div class="spec-card reveal"><div class="spec-icon">🦷</div><span>Stomatologue</span></div>
+    <div class="spec-card reveal"><div class="spec-icon">👶</div><span>Pédiatre</span></div>
+    <div class="spec-card reveal"><div class="spec-icon">🔬</div><span>Dermatologue</span></div>
+    <div class="spec-card reveal"><div class="spec-icon">🦴</div><span>Traumatologue</span></div>
+    <div class="spec-card reveal"><div class="spec-icon">👂</div><span>ORL (Oto-rhino-laryngologue)</span></div>
+    <div class="spec-card reveal"><div class="spec-icon">🧠</div><span>Neurologue</span></div>
+    <div class="spec-card reveal"><div class="spec-icon">💧</div><span>Urologue</span></div>
+    <div class="spec-card reveal"><div class="spec-icon">🫁</div><span>Chirurgien Digestif</span></div>
+    <div class="spec-card reveal"><div class="spec-icon">😷</div><span>Chirurgien Maxillo-facial</span></div>
+    <div class="spec-card reveal"><div class="spec-icon">⚗️</div><span>Endocrinologue</span></div>
+    <div class="spec-card reveal"><div class="spec-icon">❤️</div><span>Cardiologue</span></div>
+    <div class="spec-card reveal"><div class="spec-icon">👁️</div><span>Dermatologue</span></div>
+    <div class="spec-card reveal"><div class="spec-icon">🩻</div><span>Radiologue / Imagerie</span></div>
+  </div>
+</section>
+
+<!-- ── TARIFS ── -->
+<section id="tarifs">
+  <div class="section-header reveal">
+    <div class="section-tag">Nos Tarifs</div>
+    <h2 class="section-title">Consultations <span>accessibles à tous</span></h2>
+    <p class="section-sub">Des tarifs transparents pour vous permettre de planifier vos soins en toute sérénité.</p>
+  </div>
+  <div class="tarifs-grid">
+    <div class="tarif-card reveal">
+      <div class="tarif-specialite">Consultation</div>
+      <div class="tarif-nom">Médecin Généraliste</div>
+      <div class="tarif-prix">17 600 <span>XOF</span></div>
+      <div class="tarif-note">Médecine générale & urgences</div>
+    </div>
+    <div class="tarif-card reveal">
+      <div class="tarif-specialite">Spécialiste</div>
+      <div class="tarif-nom">Dermatologue</div>
+      <div class="tarif-prix">17 600 <span>XOF</span></div>
+      <div class="tarif-note">Consultation dermatologique</div>
+    </div>
+    <div class="tarif-card reveal">
+      <div class="tarif-specialite">Spécialiste</div>
+      <div class="tarif-nom">Gynécologue</div>
+      <div class="tarif-prix">17 600 <span>XOF</span></div>
+      <div class="tarif-note">Gynécologie & obstétrique</div>
+    </div>
+    <div class="tarif-card reveal">
+      <div class="tarif-specialite">Spécialiste</div>
+      <div class="tarif-nom">Pédiatre</div>
+      <div class="tarif-prix">17 600 <span>XOF</span></div>
+      <div class="tarif-note">Consultation pédiatrique</div>
+    </div>
+    <div class="tarif-card reveal">
+      <div class="tarif-specialite">Spécialiste</div>
+      <div class="tarif-nom">ORL</div>
+      <div class="tarif-prix"><span class="tarif-tbd">Sur devis</span></div>
+      <div class="tarif-note">Oto-rhino-laryngologie</div>
+    </div>
+    <div class="tarif-card reveal">
+      <div class="tarif-specialite">Spécialiste</div>
+      <div class="tarif-nom">Rhumatologue</div>
+      <div class="tarif-prix">17 600 <span>XOF</span></div>
+      <div class="tarif-note">Consultation rhumatologique</div>
+    </div>
+    <div class="tarif-card reveal">
+      <div class="tarif-specialite">Chirurgie</div>
+      <div class="tarif-nom">Chirurgien</div>
+      <div class="tarif-prix"><span class="tarif-tbd">Sur devis</span></div>
+      <div class="tarif-note">Actes chirurgicaux variables</div>
+    </div>
+    <div class="tarif-card reveal">
+      <div class="tarif-specialite">Spécialiste</div>
+      <div class="tarif-nom">Neurologue</div>
+      <div class="tarif-prix">17 600 <span>XOF</span></div>
+      <div class="tarif-note">Consultation neurologique</div>
+    </div>
+    <div class="tarif-card reveal">
+      <div class="tarif-specialite">Spécialiste</div>
+      <div class="tarif-nom">Urologue</div>
+      <div class="tarif-prix">17 600 <span>XOF</span></div>
+      <div class="tarif-note">Consultation urologique</div>
+    </div>
+  </div>
+  <p style="text-align:center;color:var(--muted);font-size:0.82rem;margin-top:28px;">
+    💡 Les tarifs affichés sont des tarifs de consultation. Les actes techniques (examens, chirurgie) sont facturés séparément.
+    Renseignez-vous auprès de l'accueil pour toute information complémentaire.
+  </p>
+</section>
+
+<!-- ── ASSURANCES ── -->
+<section id="assurances">
+  <div class="section-header reveal">
+    <div class="section-tag">Partenaires</div>
+    <h2 class="section-title">Assurances <span>acceptées</span></h2>
+    <p class="section-sub">La CMR est conventionnée avec les principales compagnies d'assurance et mutuelles de Côte d'Ivoire.</p>
+  </div>
+  <div class="assurances-wrap">
+    <div class="assurances-left reveal">
+      <p>La Clinique Médicale Roche travaille en partenariat avec les grands acteurs de l'assurance santé ivoirienne. Nos patients bénéficient d'une prise en charge facilitée grâce à nos conventions directes avec ces organismes.</p>
+      <p>Pour vérifier votre couverture ou obtenir plus d'informations sur la prise en charge de vos soins, n'hésitez pas à contacter notre service administratif.</p>
+      <a href="tel:+22521256276" style="display:inline-flex;align-items:center;gap:10px;background:var(--blue);color:white;padding:14px 26px;border-radius:50px;text-decoration:none;font-weight:700;font-size:0.9rem;box-shadow:0 6px 20px rgba(26,95,180,0.3);transition:transform 0.2s;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform=''">
+        📞 Renseignements assurance
+      </a>
+    </div>
+    <div class="assurances-grid">
+      <div class="assurance-card reveal">
+        <div class="assurance-logo">🛡️</div>
+        <div>
+          <h4>STANE</h4>
+          <p>Assurance santé</p>
+        </div>
+      </div>
+      <div class="assurance-card reveal">
+        <div class="assurance-logo">🌍</div>
+        <div>
+          <h4>ASCOMA</h4>
+          <p>Courtage & assurance</p>
+        </div>
+      </div>
+      <div class="assurance-card reveal">
+        <div class="assurance-logo">💼</div>
+        <div>
+          <h4>AXA</h4>
+          <p>Assurance internationale</p>
+        </div>
+      </div>
+      <div class="assurance-card reveal">
+        <div class="assurance-logo">🏥</div>
+        <div>
+          <h4>SOGEMAD</h4>
+          <p>Gestion médicale</p>
+        </div>
+      </div>
+      <div class="assurance-card reveal">
+        <div class="assurance-logo">🤝</div>
+        <div>
+          <h4>MUGEF-CI</h4>
+          <p>Mutuelle générale fonctionnaires</p>
+        </div>
+      </div>
+      <div class="assurance-card reveal">
+        <div class="assurance-logo">🌐</div>
+        <div>
+          <h4>SCA-INTER</h4>
+          <p>Société courtage assurance</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ── CONTACT ── -->
 <section id="contact">
   <div class="section-header reveal">
@@ -878,8 +1237,10 @@
       <h4>Clinique</h4>
       <ul>
         <li><a href="#about">À propos</a></li>
-        <li><a href="#equipe">Notre équipe</a></li>
+        <li><a href="#equipe-specialistes">Notre équipe</a></li>
         <li><a href="#services">Spécialités</a></li>
+        <li><a href="#tarifs">Tarifs</a></li>
+        <li><a href="#assurances">Assurances</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
